@@ -1,0 +1,10 @@
+Flask==3.0.3
+gunicorn==23.0.0
+joblib==1.4.2
+transformers==4.37.2
+nltk==3.9.1
+matplotlib==3.8.2
+wordcloud==1.9.3
+scikit-learn==1.4.0
+torch==2.2.0
+numpy==1.26.4
