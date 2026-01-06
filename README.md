@@ -147,7 +147,8 @@ Sentiment analysis, also known as **opinion mining**, helps businesses understan
 
 1. **Clone the repository:**
    ```bash
-   gh repo clone chandan0509/Sentiment_analysis_project
+   git clone https://github.com/chandan0509/Sentiment_Analysis_Project.git
+
 
 2. **Navigate to the project directory:**
    ```bash
